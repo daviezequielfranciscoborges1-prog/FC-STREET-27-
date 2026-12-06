@@ -1,0 +1,26 @@
+FC STREET 27 — PROJETO ANDROID (APK)
+
+O QUE É
+Este pacote é o projeto-fonte Android para gerar o aplicativo FC STREET 27, com ícone de bola e tela cheia em modo paisagem.
+
+IMPORTANTE
+Este pacote ainda NÃO é o arquivo APK instalado. O aplicativo abre a versão web hospedada do jogo dentro de uma WebView. Para o modo online funcionar, primeiro publique a pasta do servidor Node.js do FC STREET 27 e obtenha um endereço HTTPS público.
+
+COMO GERAR O APK
+1. Envie esta pasta para um repositório GitHub.
+2. No GitHub, abra a aba Actions.
+3. Escolha "Build Android APK" e toque em "Run workflow" (ou faça um commit na branch main).
+4. Quando terminar, abra a execução concluída e baixe o artefato "FC-STREET-27-APK".
+5. Dentro dele estará app-debug.apk. Instale no Android permitindo a instalação para aquela origem.
+
+PRIMEIRO USO
+1. Abra FC STREET 27.
+2. Cole o endereço HTTPS público do servidor.
+3. Toque em ABRIR FC STREET 27.
+4. Para partidas online, os dois jogadores devem usar o mesmo endereço do servidor.
+
+LIMITAÇÕES DA VERSÃO
+- É um protótipo Android inicial, não uma versão publicada na Play Store.
+- O APK depende de internet e do servidor online.
+- Não inclui o servidor dentro do APK.
+- A versão online ainda precisa de testes práticos entre dois celulares.
